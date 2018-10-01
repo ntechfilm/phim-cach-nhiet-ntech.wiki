@@ -27,13 +27,7 @@ Lưu ý chỉ dán phim cách nhiệt màu đen cho kính hậu và kính sườ
 Chất lượng dán kính ô tô còn phụ thuộc rất lớn vào tay nghề của thợ kỹ thuật dán phim cách nhiệt. Bạn nên chọn cơ sở uy tín để gửi gắm việc dán kính đen chất lượng cho xế yêu của mình.
 Với kinh nghiệm hoạt động nhiều năm  trong lĩnh vực cung cấp phim cách nhiệt , công ty TNHH Phim Cách Nhiệt NGÔI SAO sẽ tư vấn,  khảo sát , và cấp mẫu khi quý khách hàng có nhu cầu. Đội ngũ nhân viên của công ty NGÔI SAO được đào tạo bài bản sẽ tư vấn tận tình, chính xác những mẫu phim dán cách nhiệt phù hợp với yêu cầu thi công của công trình, giúp quý khách hàng  có sự hài lòng và ưng ý nhất khi sử dụng sản phẩm.
 Tư vấn thêm sản phẩm phim cách nhiệt ô tô  [tại đây](http://ntechfilm.com.vn/phim-cach-nhiet-o-to.htm):
-[URL="http://www.phimcachnhiet.com.vn/tu-van/1888_phim-cach-nhiet-la-gi.html"]Film cách nhiệt là gì?[/URL]
-[URL="http://ntechfilm.com.vn/quy-trinh-lap-dat-phim-cho-o-to.htm"]Quy trình lắp đặt phim cách nhiệt ô tô[/URL]
-[URL="http://ntechfilm.com.vn/lap-dat-phim-cho-nha-kinh.htm"]Lắp đặt phim cách nhiệt nhà kính[/URL]
-[URL="http://ntechfilm.com.vn/lua-chon-phim-cho-nha-kinh.htm"]Cách lựa chọn phim cách nhiệt nhà kính[/URL]
-[URL="http://ntechfilm.com.vn/lua-chon-phim-cho-o-to.htm"]Cách lựa chọn phim cách nhiệt ô tô[/URL]
-[URL="http://ntechfilm.com.vn/phan-biet-cac-dong-phim-cach-nhiet-ntech.htm"]Phân biệt các dòng phim cách nhiệt[/URL]
-[URL="http://ntechfilm.com.vn/phim-cach-nhiet-co-gia-bao-nhieu-mot-met-vuong.htm"]Báo giá phim cách nhiệt[/URL]
+
 
 
 
